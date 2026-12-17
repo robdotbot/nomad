@@ -3,10 +3,11 @@
 # Run by launchd (local.nomad-backup.plist) at 03:00, after the UDM backup job at 02:00, through
 # ~/Applications/NOMAD Backup.app (build-app.sh), the one app with Full Disk Access for this job.
 # If the Mac was asleep at 03:00, launchd runs it on the next wake.
-# Copies only. Nothing is ever deleted on the NAS.
+# Copies only. Nothing is ever deleted on the NAS or in Google Drive.
 #   SSD NOMAD/zim/*.zim      -> HomelabBackups/kiwix/   (also served by the homelab Kiwix)
 #   SSD NOMAD/ (minus zim/)  -> HomelabBackups/nomad/
 #   ~/.ollama/models/        -> HomelabBackups/nomad/ollama-models/
+#   SSD NOMAD/ (all of it)   -> Google Drive, if GDRIVE is set (rclone; at most GDRIVE_HOURS a night)
 # Log: ~/Library/Logs/nomad-backup.log
 set -u
 setopt pipefail   # an rsync failure must not be hidden by the grep after it
@@ -16,6 +17,8 @@ NAS="/Volumes/HomelabBackups"
 # NAS address and SMB account come from config.local.sh (git-ignored), e.g.
 #   NAS_IP=192.168.1.20      the Keychain login is saved under the IP, not the .local name
 #   NAS_USER=backup
+#   GDRIVE=gdrive:NOMAD      optional: rclone remote:folder for the cloud copy (see README)
+#   GDRIVE_HOURS=5           optional: stop uploading after this long; the next night carries on
 [[ -f "${0:A:h}/../config.local.sh" ]] && source "${0:A:h}/../config.local.sh"
 : ${NAS_IP:?set NAS_IP in config.local.sh} ${NAS_USER:?set NAS_USER in config.local.sh}
 NAS_URL="smb://$NAS_USER@$NAS_IP/HomelabBackups"
@@ -59,4 +62,21 @@ rsync -rt "$snap/" "$NAS/nomad/kolibri/" || err=1
 
 (( err )) && fail "one or more copies had errors (see ~/Library/Logs/nomad-backup.log)"
 date '+%F %T' > "$NAS/nomad/LAST_BACKUP"
+log "NAS done"
+
+# Google Drive: the whole drive, same layout. The first upload takes several nights; each run stops
+# after GDRIVE_HOURS and the next one carries on (rclone skips what's already there).
+if [[ -n "${GDRIVE:-}" ]]; then
+  log "Google Drive: $GDRIVE"
+  common=(--transfers 4 --drive-chunk-size 64M --stats 30m --stats-one-line --stats-log-level NOTICE --log-level NOTICE)
+  rclone copy "$SSD/" "$GDRIVE" "${common[@]}" --max-duration "${GDRIVE_HOURS:-5}h" --cutoff-mode soft \
+    --exclude '._*' --exclude '.DS_Store' --exclude '*.part' --exclude '/kolibri/*.sqlite3*'
+  rc=$?
+  rclone copy "$snap/" "$GDRIVE/kolibri" "${common[@]}" || rc=1
+  case $rc in
+    0)  date '+%F %T' | rclone rcat "$GDRIVE/LAST_BACKUP" ; log "Google Drive done" ;;
+    10) log "Google Drive: time limit reached, continues next run" ;;
+    *)  fail "Google Drive upload had errors (rclone exit $rc)" ;;
+  esac
+fi
 log "done"

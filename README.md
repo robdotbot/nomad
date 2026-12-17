@@ -174,3 +174,22 @@ GitHub release with that changelog section as its notes (needs `gh`).
 (`HomelabBackups/nomad/` and `kiwix/`). It runs through a tiny signed app so macOS can grant it
 Full Disk Access. `scripts/install-backup.sh` builds and loads it. NAS address and account go in
 `config.local.sh` (`NAS_IP`, `NAS_USER`), which git ignores.
+
+### Google Drive copy (optional)
+
+The same job can also copy the whole drive to Google Drive with `rclone` (copies only, never deletes).
+About 300 GB, so it needs a paid Google storage plan. The first upload takes several nights: each run
+stops after `GDRIVE_HOURS` (default 5) and the next one carries on.
+
+1. `brew install rclone`, then connect your Google account (opens a browser to sign in). `drive.file`
+   lets rclone see only the files it uploads, nothing else in your Drive:
+   ```
+   rclone config create gdrive drive scope=drive.file
+   ```
+2. Add to `config.local.sh`:
+   ```
+   GDRIVE=gdrive:NOMAD
+   ```
+3. Run it now, or wait for 03:00: `launchctl kickstart gui/$(id -u)/local.nomad-backup`
+
+Restore with `rclone copy gdrive:NOMAD "/Volumes/EXTREME PRO/NOMAD"`.
