@@ -49,7 +49,7 @@
   const base = location.origin + location.pathname.replace(/[^/]*$/, '');
   // One map file per region in maps/ (served by pmtiles on :8091). Regions don't overlap, so each
   // gets its own copy of the basemap layers; only the first keeps the background layer.
-  const REGIONS = ['us-west', 'san-antonio'];
+  const REGIONS = ['texas'];
   // Near Home: OpenStreetMap places from the same tiles ("pois" layer, by kind).
   const KINDS = [
     ['Hospitals', '#ff453a', ['hospital']],

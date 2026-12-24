@@ -35,7 +35,7 @@ programmer in `installers/radio/` is a Windows app.
 | Education | http://127.0.0.1:8092/ | Kolibri with Khan Academy (US curriculum) |
 | Guides | launcher → Guides (`guides/`) | Army first aid + survival manuals, BTECH UV-PRO manuals, NIFOG/ARES/band chart, FAA airband frequencies, FEMA guide, San Antonio winter |
 | Vault | double-click `NOMAD Vault.sparsebundle` | Encrypted (AES-256) folder for IDs, insurance, medical records. Password: yours only |
-| Maps | launcher → Maps (Near Home: nearest ER, fire, police, pharmacy) | Street maps: US West (`maps/us-west.pmtiles`), greater San Antonio, TX (`maps/san-antonio.pmtiles`) |
+| Maps | launcher → Maps (Near Home: nearest ER, fire, police, pharmacy) | Street maps: all of Texas (`maps/texas.pmtiles`) |
 
 ## What's where
 
@@ -68,6 +68,5 @@ pmtiles (`brew install pmtiles`).
 - ZIMs: newer files at https://download.kiwix.org/zim/ . Put them in `zim/` and the NAS `kiwix/`.
 - Khan Academy: `KOLIBRI_HOME="/Volumes/EXTREME PRO/NOMAD/kolibri" kolibri manage importcontent network c9d7f950ab6b5a1199e3d6c10d7f0103`
   (about 2,300 files are permanently missing on Kolibri's server and are always skipped).
-- Maps: `pmtiles extract https://build.protomaps.com/<YYYYMMDD>.pmtiles maps/us-west.pmtiles --bbox=-125.0,31.3,-109.0,49.1 --maxzoom=15`
-  and `... maps/san-antonio.pmtiles --bbox=-99.3,28.9,-97.8,30.1 --maxzoom=15`.
+- Maps: `pmtiles extract https://build.protomaps.com/<YYYYMMDD>.pmtiles maps/texas.pmtiles --bbox=-106.7,25.8,-93.5,36.6 --maxzoom=15`.
   To add a region: extract it into `maps/`, then add its name to `REGIONS` in `web/map.html`.

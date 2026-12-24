@@ -1,3 +1,2 @@
 # name	bbox (west,south,east,north)	— one pmtiles file per region; add the name to REGIONS in web/map.html too
-us-west	-125.0,31.3,-109.0,49.1
-san-antonio	-99.3,28.9,-97.8,30.1
+texas	-106.7,25.8,-93.5,36.6

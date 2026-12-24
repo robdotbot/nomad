@@ -9,7 +9,7 @@ import Pbf from 'pbf';
 
 const NOMAD = process.argv[2];
 const AREAS = [   // [name, map file, west, south, east, north]
-  ['San Antonio', 'san-antonio', -98.80, 29.20, -98.20, 29.75],
+  ['San Antonio', 'texas', -98.80, 29.20, -98.20, 29.75],
 ];
 const KINDS = new Set(['hospital', 'clinic', 'doctors', 'fire_station', 'police', 'pharmacy', 'drinking_water', 'supermarket', 'fuel', 'veterinary', 'animal_shelter']);
 const Z = 15;

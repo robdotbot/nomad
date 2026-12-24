@@ -23,7 +23,7 @@
 
   <div class="heroes">
     <a class="hero" href="docs.html" style="--c1:#ff5e57;--c2:#c0392b"><div class="badge" data-ic="siren"></div><div><b>Emergency library</b><small>Guides, manuals &amp; books for right now</small></div></a>
-    <a class="hero" href="map.html" style="--c1:#34c759;--c2:#1f8a3b"><div class="badge" data-ic="map"></div><div><b>Maps</b><small>San Antonio, Texas</small></div></a>
+    <a class="hero" href="map.html" style="--c1:#34c759;--c2:#1f8a3b"><div class="badge" data-ic="map"></div><div><b>Maps</b><small>All of Texas</small></div></a>
     <a class="hero" href="map.html?near=1" style="--c1:#0a84ff;--c2:#0050b3"><div class="badge" data-ic="pin"></div><div><b>Near Home</b><small>ER · fire · police · pharmacy · water</small></div></a>
   </div>
 
@@ -67,7 +67,7 @@
     ['docs.html', 'folder', ['#40c8e0', '#14839a'], 'Docs', 'PDF manuals & guides'],
     ['chat.html', 'sparkles', ['#bf5af2', '#7d2ab8'], 'AI assistant', 'Offline chat', OLLAMA + '/api/tags', 'Run Start NOMAD'],
     [KOLIBRI + '/', 'cap', ['#30d158', '#1a8a3a'], 'Education', 'Khan Academy, K–12', KOLIBRI + '/', 'Run Start NOMAD'],
-    ['map.html', 'map', ['#34c759', '#1f8a3b'], 'Maps', 'Offline street maps', TILES + '/san-antonio/0/0/0.mvt', 'Run Start NOMAD'],
+    ['map.html', 'map', ['#34c759', '#1f8a3b'], 'Maps', 'Offline street maps', TILES + '/texas/0/0/0.mvt', 'Run Start NOMAD'],
     ['tools/cyberchef/index.html', 'flask', ['#8e8e93', '#48484a'], 'CyberChef', 'Decode, convert, hash'],
   ];
   $('#tools').innerHTML = tools.map(([href, ic, c, t, s, chk, off]) =>

@@ -99,7 +99,7 @@ The vault (`NOMAD Vault.sparsebundle`) still opens on the Mac from exFAT, but no
 | `docs-index` | Page counts and first-page thumbnails for the launcher (`web/data/docs.js`, `web/thumbs/`) | 5 MB | the guides |
 | `installers` | Kiwix, Ollama, Python, Kolibri wheels, pmtiles, Baofeng CPS; writes `SHA256SUMS` | 350 MB | `manifests/installers.tsv` |
 | `windows` | Portable Windows x64 apps for `Start NOMAD.bat`: Python 3.14 (embeddable), kiwix-serve, pmtiles, Ollama, Kolibri (unpacked wheel), unpacked into `windows/` | 3.5 GB | `manifests/windows.tsv` |
-| `maps` | US West and San Antonio, street level | 3.6 GB | Protomaps build, `manifests/maps.tsv` |
+| `maps` | All of Texas, street level | 1.5 GB | Protomaps build, `manifests/maps.tsv` |
 | `near-index` | Hospitals, fire stations, police, pharmacies, water, groceries, fuel, vets around each city (`web/data/near.js`); needs node | 0.1 MB | the maps |
 | `zim` | Wikipedia (maxi), MDWiki, iFixit, Wikivoyage, 5 zimgit guides, 6 how-to video collections; SHA-256 checked | 165 GB | `manifests/zim.txt` |
 | `videos-index` | Video titles, lengths and thumbnails for the Watch pages (`web/data/videos.js`, `web/vthumbs/`); needs python3 | 20 MB | the video ZIMs |
