@@ -71,10 +71,6 @@ const DOC_TITLES = {
   'guides/military/ATP-4-02.11-First-Aid-2026.pdf': 'Army ATP 4-02.11: Casualty Response and First Aid (2026)',
   'guides/military/Multi-Service-Survival-Manual.pdf': 'Multi-Service Survival Manual',
   'guides/fema/FEMA-Are-You-Ready-Guide.pdf': 'FEMA: Are You Ready? Citizen Preparedness Guide',
-  'guides/las-vegas/Clark-County-Preparedness-Resources-Handbook.pdf': 'Clark County Preparedness Resources Handbook',
-  'guides/las-vegas/Clark-County-Stay-Cool-Tips.pdf': 'Clark County: Stay Cool Tips',
-  'guides/las-vegas/SNHD-preparing-for-extreme-heat-conditions.html': 'SNHD: Preparing for Extreme Heat',
-  'guides/las-vegas/SNHD-safety-precautions-during-and-after-floods.html': 'SNHD: Flood Safety',
   'guides/san-antonio/SA-Winter-Weather-Preparedness-Guide.pdf': 'San Antonio Winter Weather Preparedness Guide',
   'guides/radio/BTECH-UV-PRO-Manual-Rev3.pdf': 'BTECH UV-PRO User Manual (Rev 3)',
   'guides/radio/BTECH-App-Manual-UV-PRO-2025.pdf': 'BTECH App Manual: UV-PRO (2025)',
@@ -84,7 +80,6 @@ const DOC_TITLES = {
   'guides/radio/CISA-NIFOG-2.02.pdf': 'CISA NIFOG 2.02: Interoperability Field Guide',
   'guides/radio/ARRL-ARES-Field-Resources-Manual-2019.pdf': 'ARRL ARES Field Resources Manual',
   'guides/radio/ARRL-US-Amateur-Bands-Chart.pdf': 'ARRL US Amateur Bands Chart',
-  'guides/radio/FAA-Chart-Supplement-Southwest-2026-10-29.pdf': 'FAA Chart Supplement: Southwest (airband)',
   'guides/radio/FAA-Chart-Supplement-South-Central-2026-10-29.pdf': 'FAA Chart Supplement: South Central (airband)',
 };
 const BIBLES = [

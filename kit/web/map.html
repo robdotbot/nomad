@@ -83,13 +83,13 @@
 
   const startHash = location.hash;   // read before the map writes its own
   const map = new maplibregl.Map({
-    container: 'map', center: [-110, 36], zoom: 4, maxZoom: 18, hash: true,
+    container: 'map', center: [-98.49, 29.42], zoom: 10, maxZoom: 18, hash: true,
     style: { version: 8, glyphs: base + 'assets/fonts/{fontstack}/{range}.pbf', sprite: base + 'assets/sprites/v4/' + flavor, sources, layers },
   });
   map.addControl(new maplibregl.NavigationControl());
   map.addControl(new maplibregl.ScaleControl({ unit: 'imperial' }));
 
-  const PLACES = { 'Las Vegas': [-115.14, 36.17, 12], 'Henderson': [-114.98, 36.04, 13], 'San Antonio': [-98.49, 29.42, 12] };
+  const PLACES = { 'San Antonio': [-98.49, 29.42, 12] };
   for (const [name, [lon, lat, z]] of Object.entries(PLACES)) {
     const b = document.createElement('button'); b.textContent = name;
     b.onclick = () => map.jumpTo({ center: [lon, lat], zoom: Math.max(z, near ? 13 : 0) });
@@ -126,7 +126,7 @@
     const col = k => (KINDS.find(x => x[2].includes(k)) || [, '#888'])[1];
     listEl.innerHTML = !(window.NEAR || []).length ? '<p>No places index. Run scripts/near-index.sh.</p>'
       : feats.length && feats[0].d < 60 ? feats.map((f, i) => `<div data-i="${i}"><i style="background:${col(f.kind)}"></i>${f.name.replace(/[<&]/g, '')}<span>${f.d < 0.1 ? '<0.1' : f.d.toFixed(1)} mi</span></div>`).join('')
-      : '<p>Places are indexed around Las Vegas, Henderson and San Antonio. Pick one above.</p>';
+      : '<p>Places are indexed around San Antonio. Pick it above.</p>';
     listEl.querySelectorAll('[data-i]').forEach(el => el.onclick = () => { const f = feats[el.dataset.i]; map.flyTo({ center: [f.lng, f.lat], zoom: Math.max(map.getZoom(), 15) }); });
   }
   function setNear(v) {
@@ -138,7 +138,7 @@
   map.on('moveend', updateList);
   map.on('load', () => {
     if (new URLSearchParams(location.search).get('near')) {
-      if (!startHash) map.jumpTo({ center: [-115.14, 36.17], zoom: 10 });
+      if (!startHash) map.jumpTo({ center: [-98.49, 29.42], zoom: 10 });
       setNear(true);
     }
   });

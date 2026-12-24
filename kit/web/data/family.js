@@ -2,7 +2,7 @@
 // Anything left as null shows as "add this" on the page. Keep secrets (passwords, account numbers,
 // SSNs) in the encrypted vault, not here: this file sits unencrypted on the drive and the NAS.
 window.FAMILY = {
-  home: null,                 // e.g. 'Springfield, NV' (shown on checklists)
+  home: null,                 // e.g. 'San Antonio, TX' (shown on checklists)
   people: [],                 // e.g. [{ name: 'Alex', role: 'Parent', born: 1985, meds: 'none', allergies: 'penicillin' }]
   contacts: [
     // { name: 'Out-of-area contact', who: 'Aunt Sam (Phoenix)', phone: '602-555-0100', note: 'Everyone texts here' },

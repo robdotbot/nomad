@@ -1,6 +1,5 @@
 // Emergency checklists. Each opens at emergency.html?id=<id>. Ticks are remembered per browser.
-// Written for Las Vegas / Henderson (heat, flash floods, quakes, wildfire smoke) and San Antonio
-// (freezes, flash floods, heat). Personal details live in data/family.js.
+// Written for San Antonio, Texas (freezes, flash floods, heat). Personal details live in data/family.js.
 // Phone numbers checked Nov 2026; confirm on each utility's site when online.
 window.EMERGENCIES = [
 {
@@ -9,12 +8,12 @@ window.EMERGENCIES = [
     { name: 'First 5 minutes', items: [
       { t: 'Grab a light, not a candle', d: 'Flashlights, headlamps, lanterns. Candles are a leading cause of house fires during outages.' },
       { t: 'Just us or the whole street?', d: 'Look out the window. If only your home is dark, check the breaker panel and reset a tripped breaker once. If it trips again, leave it off.' },
-      { t: 'Report it and get the news', d: 'NV Energy (Southern NV): 702-402-2900. CPS Energy (San Antonio): 210-353-4357. NOAA weather radio on the Baofeng/BTECH (WX channels, 162.400–162.550 MHz). Car radio: KNPR 88.9 FM (Las Vegas), WOAI 1200 AM (San Antonio).' },
+      { t: 'Report it and get the news', d: 'CPS Energy (San Antonio): 210-353-4357. NOAA weather radio on the Baofeng/BTECH (WX channels, 162.400–162.550 MHz). Car radio: WOAI 1200 AM (San Antonio).' },
       { t: 'Keep fridge and freezer closed', d: 'A closed fridge stays cold about 4 hours. A full freezer holds about 48 hours (half-full about 24).' },
       { t: 'Unplug sensitive electronics', d: 'TVs, computers, appliances: surges hit when power returns. Leave one lamp switched on so you know when it\'s back.' },
     ]},
     { name: 'First hour', items: [
-      { t: 'Keep cool (or warm) now', d: 'Summer in Vegas or Texas: close blinds on the sunny side, everyone hydrates, move to the coolest room. Winter freeze: close off unused rooms and layer up before the house cools.', urgent: true },
+      { t: 'Keep cool (or warm) now', d: 'Texas summer: close blinds on the sunny side, everyone hydrates, move to the coolest room. Winter freeze: close off unused rooms and layer up before the house cools.', urgent: true },
       { t: 'Fill water containers', d: 'Long outages can drop water pressure. Fill pots, pitchers, and the bathtub (for flushing and washing).' },
       { t: 'Move essentials to battery power', d: 'Fridge first, then medical devices, then the router and this computer. Phones to 100%, then Low Power Mode.' },
       { t: 'Garage door: manual release', d: 'Pull the red cord to disengage the opener so cars aren\'t trapped. Lock the door manually afterward.' },
@@ -34,7 +33,7 @@ window.EMERGENCIES = [
     { name: 'Right now', items: [
       { t: 'Is it a boil-water notice or no water at all?', d: 'Boil notice: tap water is unsafe to drink without treatment. No pressure: check for a main break or your own leak first.' },
       { t: 'Stop using tap water for drinking if unsure', d: 'Use stored bottled water for drinking, formula, brushing teeth and washing produce.', urgent: true },
-      { t: 'Report it', d: 'Las Vegas Valley Water District customer care: 702-870-4194. SAWS (San Antonio) water emergencies, 24/7: 210-704-7297.' },
+      { t: 'Report it', d: 'SAWS (San Antonio) water emergencies, 24/7: 210-704-7297.' },
       { t: 'Shut the main valve if a pipe burst', d: 'See Our House for where the shutoff is. Turn clockwise until it stops.' },
     ]},
     { name: 'Make water safe', items: [
@@ -176,7 +175,7 @@ window.EMERGENCIES = [
       { t: 'Seizure over 5 minutes, or several in a row', d: 'Also collapse, can\'t stand, or sudden wobbly walking.', urgent: true },
       { t: 'Overheated: heavy panting, drooling, bright red gums, wobbly', d: 'Heatstroke. Start cooling first (below), then drive with the A/C on.', urgent: true },
       { t: 'Straining to pee with little or nothing coming out', d: 'A blocked bladder, mostly in males, can kill in a day or two.' },
-      { t: 'Snake bite', d: 'Rattlesnakes in both Nevada and Texas, plus copperheads and coral snakes around San Antonio. Keep the dog still and calm, carry it if you can, take the collar off (swelling). No cutting, sucking, ice or tourniquet. Go now: antivenom works best early.', urgent: true },
+      { t: 'Snake bite', d: 'Rattlesnakes, copperheads and coral snakes all live around San Antonio. Keep the dog still and calm, carry it if you can, take the collar off (swelling). No cutting, sucking, ice or tourniquet. Go now: antivenom works best early.', urgent: true },
     ]},
     { name: 'Ate something bad', items: [
       { t: 'Call a pet poison line', d: 'ASPCA Animal Poison Control 888-426-4435 or Pet Poison Helpline 855-764-7661, 24/7 (a fee is charged). Have the package, the dog\'s weight and the time it ate it.', urgent: true },
@@ -194,7 +193,7 @@ window.EMERGENCIES = [
       { t: 'Hurt leg or back', d: 'Don\'t splint. Slide a board, door or blanket under a dog that can\'t walk and carry it flat.' },
     ]},
     { name: 'Disasters, heat and lost dogs', items: [
-      { t: 'Never leave a dog in a car', d: 'In a Vegas or Texas summer a parked car passes 120 °F within minutes, windows cracked or not.', urgent: true },
+      { t: 'Never leave a dog in a car', d: 'In a Texas summer a parked car passes 120 °F within minutes, windows cracked or not.', urgent: true },
       { t: 'Pavement test: 7 seconds', d: 'If the back of your hand can\'t stay on the asphalt for 7 seconds, it will burn paws. Walk early morning or late evening, on grass.' },
       { t: 'Evacuating: the dog comes too', d: 'Leash, collar with ID tag, carrier or crate, 3+ days of food and water, meds, bowls, poop bags, vaccine records (shelters ask for rabies proof), and a recent photo of you with the dog.' },
       { t: 'Storms and fireworks: keep them in', d: 'Scared dogs bolt. Close doors and the gate, ID tag on, microchip registered with your current phone number.' },
@@ -208,7 +207,7 @@ window.EMERGENCIES = [
     { name: 'Get out first', items: [
       { t: 'Everyone and pets out now', d: 'Leave the door open behind you. Go upwind, well away from the house.', urgent: true },
       { t: 'No sparks', d: 'Don\'t flip light switches, use phones, start cars, ring doorbells or light anything inside or near the house.', urgent: true },
-      { t: 'Call from outside', d: '911, then the gas company. Southwest Gas (Nevada) 24/7: 877-860-6020. CPS Energy (San Antonio): 210-353-4357.' },
+      { t: 'Call from outside', d: '911, then the gas company. CPS Energy (San Antonio): 210-353-4357.' },
     ]},
     { name: 'Then', items: [
       { t: 'Shut off at the meter only if safe', d: 'Quarter turn with a wrench so the valve tab is crosswise to the pipe. Only the gas company should turn it back on.' },
@@ -240,20 +239,20 @@ window.EMERGENCIES = [
       { t: 'Heat exhaustion', d: 'Heavy sweating, cold clammy skin, weakness, nausea, headache. Move to cool air, loosen clothes, sip water. Getting worse or over an hour: medical help.' },
     ]},
     { name: 'Stay cool', items: [
-      { t: 'Never leave anyone in a car', d: 'A parked car turns deadly within 10–15 minutes in Las Vegas or Texas summers and can pass 120 °F. Check the back seat every time.', urgent: true },
+      { t: 'Never leave anyone in a car', d: 'A parked car turns deadly within 10–15 minutes in Texas summers and can pass 120 °F. Check the back seat every time.', urgent: true },
       { t: 'Cool the house', d: 'Blinds shut on sunny sides, ceiling fans counter-clockwise, cook outside or not at all.' },
       { t: 'Drink before you\'re thirsty', d: 'Water every 15–20 minutes when outside. Avoid alcohol. Electrolytes if sweating a lot.' },
-      { t: 'Cooling centers', d: 'Clark County and San Antonio open cooling stations in heat warnings; libraries and malls work too. Clark County guide is in Docs.' },
+      { t: 'Cooling centers', d: 'San Antonio opens cooling centers in heat warnings (call 311); libraries and malls work too.' },
       { t: 'Outdoor work: early or not at all', d: 'Before 10 a.m. Pavement burns paws and bare feet.' },
     ]},
   ],
 },
 {
-  id: 'flood', title: 'Flash Flood / Storm', sub: 'Monsoon, thunderstorm, hurricane remnants', icon: 'flood', c: ['#30b0c7', '#0e6f85'], topic: 'home', more: true,
+  id: 'flood', title: 'Flash Flood / Storm', sub: 'Thunderstorm, flash flood, hurricane remnants', icon: 'flood', c: ['#30b0c7', '#0e6f85'], topic: 'home', more: true,
   phases: [
     { name: 'Now', items: [
-      { t: 'Turn around, don\'t drown', d: '6 inches of moving water can knock you down; 12 inches can float a car. Never drive into a flooded road, wash or low-water crossing.', urgent: true },
-      { t: 'Get to higher ground', d: 'Away from washes, channels and drainage tunnels. Flash floods can arrive under a clear sky from storms miles away.' },
+      { t: 'Turn around, don\'t drown', d: '6 inches of moving water can knock you down; 12 inches can float a car. Never drive into a flooded road or low-water crossing.', urgent: true },
+      { t: 'Get to higher ground', d: 'Away from creeks, channels and drainage tunnels. Flash floods can arrive under a clear sky from storms miles away.' },
       { t: 'Lightning: go inside', d: 'When thunder roars, go indoors. Not under trees, not in open fields.' },
     ]},
     { name: 'After', items: [
@@ -283,7 +282,7 @@ window.EMERGENCIES = [
   id: 'nocomms', title: 'No Phones / Internet', sub: 'Cell network down', icon: 'phoneOff', c: ['#5e5ce6', '#3634a3'], topic: 'comms', more: true,
   phases: [
     { name: 'Get information', items: [
-      { t: 'Radio first', d: 'NOAA weather radio on the Baofeng or BTECH (WX channels). AM/FM in the car: KNPR 88.9 FM (Las Vegas), WOAI 1200 AM (San Antonio).' },
+      { t: 'Radio first', d: 'NOAA weather radio on the Baofeng or BTECH (WX channels). AM/FM in the car: WOAI 1200 AM (San Antonio).' },
       { t: 'Try a text', d: 'SMS often works when calls fail. One short message to your out-of-area contact.' },
       { t: 'Wi-Fi calling', d: 'If home internet works but cell doesn\'t, turn on Wi-Fi calling.' },
     ]},

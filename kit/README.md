@@ -33,9 +33,9 @@ programmer in `installers/radio/` is a Windows app.
 | Library | http://127.0.0.1/ (or the Kiwix app) | Wikipedia, medical wiki, survival guides, iFixit, Wikivoyage |
 | AI assistant | launcher → AI assistant | Ollama on the Mac's GPU: `qwen3.8:27b` (best answers), `qwen3.5:9b` (on battery) |
 | Education | http://127.0.0.1:8092/ | Kolibri with Khan Academy (US curriculum) |
-| Guides | launcher → Guides (`guides/`) | Army first aid + survival manuals, BTECH UV-PRO manuals, NIFOG/ARES/band chart, FAA airband frequencies, FEMA guide, Las Vegas heat/flood, San Antonio winter |
+| Guides | launcher → Guides (`guides/`) | Army first aid + survival manuals, BTECH UV-PRO manuals, NIFOG/ARES/band chart, FAA airband frequencies, FEMA guide, San Antonio winter |
 | Vault | double-click `NOMAD Vault.sparsebundle` | Encrypted (AES-256) folder for IDs, insurance, medical records. Password: yours only |
-| Maps | launcher → Maps (Near Home: nearest ER, fire, police, pharmacy) | Street maps: US West incl. Las Vegas/Henderson (`maps/us-west.pmtiles`), greater San Antonio, TX (`maps/san-antonio.pmtiles`) |
+| Maps | launcher → Maps (Near Home: nearest ER, fire, police, pharmacy) | Street maps: US West (`maps/us-west.pmtiles`), greater San Antonio, TX (`maps/san-antonio.pmtiles`) |
 
 ## What's where
 

@@ -34,7 +34,7 @@
         ['Everything', 'This Mac + the EXTREME PRO drive. No internet needed.'],
         ['Start it', 'Plug in the drive, double-click <b>Start NOMAD</b> (Start NOMAD.command on a Mac, Start NOMAD.bat on Windows).'],
         ['Library (Wikipedia, medical, iFixit)', 'Mac: Kiwix app → <b>Hotspot</b> → select all books → Start. Windows: it starts by itself. On a Mac, phones on the same Wi-Fi can read it too.'],
-        ['Maps', 'Offline street maps of Las Vegas, Henderson and San Antonio, with hospitals and fire stations under <a href="map.html?near=1" style="color:var(--blue)">Near Home</a>.'],
+        ['Maps', 'Offline street maps of San Antonio, with hospitals and fire stations under <a href="map.html?near=1" style="color:var(--blue)">Near Home</a>.'],
         ['AI assistant', 'Runs on this Mac. Use the 9B model on battery; the 27B gives better answers on power.'],
         ['Encrypted vault', 'Double-click <b>NOMAD Vault.sparsebundle</b> on the drive for IDs, insurance and medical records.'],
         ['Backup', 'Every night at 3 a.m. to the NAS (HomelabBackups).'],
@@ -52,9 +52,9 @@
         ${panel('Emergency numbers', rows([
           ['Police · fire · ambulance', '<b>911</b> (text 911 if you can\'t call)'],
           ['Poison Control', '<b>1-800-222-1222</b>'],
-          ['Power: NV Energy · CPS Energy', '702-402-2900 · 210-353-4357'],
-          ['Gas: Southwest Gas · CPS Energy', '877-860-6020 · 210-353-4357'],
-          ['Water: LVVWD · SAWS', '702-870-4194 · 210-704-7297'],
+          ['Power: CPS Energy', '210-353-4357'],
+          ['Gas: CPS Energy', '210-353-4357'],
+          ['Water: SAWS', '210-704-7297'],
           ...((F.doctors || []).map(d => [d.name, esc(d.phone)])),
         ]))}
         ${panel('Radio plan', rows([
